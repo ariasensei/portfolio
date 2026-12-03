@@ -106,7 +106,7 @@
   }
 
   /* Active nav link */
-  var sectionIds = ["about", "expertise", "experience", "work", "education", "contact"];
+  var sectionIds = ["about", "expertise", "experience", "work", "courseware", "education", "contact"];
   var navAnchors = {};
   sectionIds.forEach(function (id) {
     var link = document.querySelector('.nav-links a[href="#' + id + '"]');

@@ -17,3 +17,7 @@ favicon.svg     Monogram favicon
 ```
 
 Built with plain HTML, CSS, and JavaScript — no build step or dependencies. Fonts are loaded from Google Fonts.
+
+## Courseware section
+
+The `#courseware` section lists original lecture decks, laboratory manuals, and course modules (© 2026 Maria Kristina D. Basa, all rights reserved). Each card opens an email request for the materials; add, rename, or remove cards in `index.html` under `<!-- COURSEWARE -->`.
